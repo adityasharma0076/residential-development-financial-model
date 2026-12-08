@@ -6,6 +6,11 @@
 **Tools:** Microsoft Excel, Python  
 **Currency:** CAD  
 **Project Type:** Applied Financial Modelling Case Study
+## Investment Performance Dashboard
+
+![Residential Development Financial Dashboard](./Residential_Dashboard.png)
+
+---
 ## Project Files
 
 | Document | Description |
