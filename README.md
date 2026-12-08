@@ -6,7 +6,15 @@
 **Tools:** Microsoft Excel, Python  
 **Currency:** CAD  
 **Project Type:** Applied Financial Modelling Case Study
+## Project Files
 
+| Document | Description |
+|---|---|
+| [Excel Financial Model](./Real_Estate_Development_Model.xlsx) | Integrated 48-month financial model, cash flow projections and sensitivity analysis |
+| [Investment Memorandum](./Real_Estate_Investment_Memorandum.pdf) | Investment feasibility, financial performance and strategic recommendations |
+| [Development Financing Report](./Residential_Development_Financing_Report.pdf) | Capital structure, debt financing and equity funding analysis |
+
+---
 ## Executive Summary
 
 This project evaluates the financial feasibility of a hypothetical 250-unit residential development through a comprehensive 48-month financial model.
